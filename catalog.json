@@ -12,4 +12,17 @@
   "type": "mp4",
   "url": "https://download.blender.org/demo/movies/BBB/bbb_sunflower_1080p_30fps_normal.mp4"
  }
+  {
+  "id": "cinderela",
+  "kind": "filme",
+  "title": "Cinderela",
+  "year": "1950",
+  "genre": "Animação",
+  "synopsis": "Cinderela (1950) acompanha uma jovem maltratada pela madrasta e meia-irmãs que, com a magia de sua Fada-Madrinha, vai ao baile real, conquista o príncipe e foge à meia-noite deixando um sapatinho de cristal.",
+  "poster": "",
+  "license": "CC",
+  "source": "GOOGLE DRIV",
+  "type": "mp4",
+  "url": "https://drive.google.com/file/d/1421D5NoVeAi-IwS9wmHHKBdq4sj2yM60/view"
+ }
 ]
