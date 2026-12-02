@@ -1,0 +1,15 @@
+[
+ {
+  "id": "big-buck-bunny",
+  "kind": "filme",
+  "title": "Big Buck Bunny",
+  "year": "2008",
+  "genre": "Animação",
+  "synopsis": "Um coelho gigante e gentil enfrenta três roedores que atormentam a floresta. Curta de animação feito com Blender.",
+  "poster": "",
+  "license": "CC BY 3.0",
+  "source": "Blender Foundation - peach.blender.org",
+  "type": "mp4",
+  "url": "https://download.blender.org/demo/movies/BBB/bbb_sunflower_1080p_30fps_normal.mp4"
+ }
+]
