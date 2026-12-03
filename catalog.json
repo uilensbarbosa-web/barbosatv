@@ -1,41 +1,16 @@
 [
  {
-  "id": "big-buck-bunny",
-  "kind": "filme",
-  "title": "Big Buck Bunny",
-  "year": "2008",
-  "genre": "Animação",
-  "synopsis": "Um coelho gigante e gentil enfrenta três roedores que atormentam a floresta. Curta de animação feito com Blender.",
-  "poster": "",
-  "license": "CC BY 3.0",
-  "source": "Blender Foundation - peach.blender.org",
-  "type": "mp4",
-  "url": "https://download.blender.org/demo/movies/BBB/bbb_sunflower_1080p_30fps_normal.mp4"
- },
- {
-  "id": "cinderela",
-  "kind": "filme",
-  "title": "Cinderela",
-  "year": "1950",
-  "genre": "Animação",
-  "synopsis": "Cinderela (1950) acompanha uma jovem maltratada pela madrasta e meia-irmãs que, com a magia de sua Fada-Madrinha, vai ao baile real, conquista o príncipe e foge à meia-noite deixando um sapatinho de cristal.",
-  "poster": "",
-  "license": "CC",
-  "source": "GOOGLE DRIV",
-  "type": "mp4",
-  "url": "https://drive.google.com/file/d/1421D5NoVeAi-IwS9wmHHKBdq4sj2yM60/view"
- },
- {
-  "id": "Aquele-natal",
-  "kind": "filme",
-  "title": "Aquele Natal",
-  "year": "2024",
-  "genre": "Animação",
-  "synopsis": "Quando uma nevasca histórica paralisa a cidade de Wellington-on-Sea, os planos de várias famílias — e do próprio Papai Noel — saem completamente do controle neste Natal inesquecível.",
-  "poster": "",
-  "license": "??",
-  "source": "Embedapi.top",
-  "type": "mp4",
-  "url": "https://embedplayapi.top/embed/645757"
- }
+ "id": "Aquele-natal",
+ "kind": "filme",
+ "title": "Aquele Natal",
+ "year": "2024",
+ "genre": "Animação",
+ "synopsis": "Quando uma nevasca histórica paralisa a cidade de Wellington-on-Sea, os planos de várias famílias — e do próprio Papai Noel — saem completamente do controle neste Natal inesquecível.",
+ "poster": "https://br.web.img3.acsta.net/r_1280_720/img/24/2d/242d90670ddbdbe55495cd0ccfc729bc.jpg",
+ "license": "CC",
+ "source": "Embedapi.top",
+ "type": "web",
+ "autoTap": false,
+ "url": "https://embedplayapi.top/embed/645757"
+}
 ]
