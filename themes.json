@@ -1,0 +1,63 @@
+[
+ {
+  "id": "musica",
+  "label": "Música",
+  "query": "música ao vivo show",
+  "category_id": "10"
+ },
+ {
+  "id": "esportes",
+  "label": "Esportes",
+  "query": "melhores momentos esportes",
+  "category_id": "17"
+ },
+ {
+  "id": "futebol",
+  "label": "Futebol",
+  "query": "futebol gols melhores momentos"
+ },
+ {
+  "id": "noticias",
+  "label": "Notícias",
+  "query": "notícias hoje jornal",
+  "category_id": "25"
+ },
+ {
+  "id": "filmes",
+  "label": "Filmes e séries",
+  "query": "trailer oficial filme série",
+  "category_id": "1"
+ },
+ {
+  "id": "games",
+  "label": "Games",
+  "query": "gameplay jogos",
+  "category_id": "20"
+ },
+ {
+  "id": "ciencia",
+  "label": "Ciência e tecnologia",
+  "query": "ciência tecnologia explicado",
+  "category_id": "28"
+ },
+ {
+  "id": "docs",
+  "label": "Documentários",
+  "query": "documentário"
+ },
+ {
+  "id": "culinaria",
+  "label": "Culinária",
+  "query": "receitas fáceis culinária"
+ },
+ {
+  "id": "infantil",
+  "label": "Infantil",
+  "query": "desenhos infantis para crianças"
+ },
+ {
+  "id": "relax",
+  "label": "Relaxar",
+  "query": "sons relaxantes natureza música ambiente"
+ }
+]
