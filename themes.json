@@ -1,14 +1,14 @@
 [
  {
-  "id": "musica",
-  "label": "Música",
-  "query": "música ao vivo show",
+  "id": "ecbahia",
+  "label": "Bahia",
+  "query": "notícias do bahia",
   "category_id": "10"
  },
  {
-  "id": "esportes",
-  "label": "Esportes",
-  "query": "melhores momentos esportes",
+  "id": "mercado-da-bola",
+  "label": "Mercado da Bola",
+  "query": "movimentações do mercado da bola",
   "category_id": "17"
  },
  {
@@ -17,9 +17,9 @@
   "query": "futebol gols melhores momentos"
  },
  {
-  "id": "noticias",
-  "label": "Notícias",
-  "query": "notícias hoje jornal",
+  "id": "vasco",
+  "label": "Vasco",
+  "query": "notícias sobre o vasco",
   "category_id": "25"
  },
  {
