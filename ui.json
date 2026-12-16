@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "decorations": [
+    {
+      "type": "christmas_lights",
+      "enabled": true,
+      "start": "2026-12-01",
+      "end": "2027-01-06",
+      "colors": ["#FF3B30", "#34C759", "#FFD60A", "#0A84FF"],
+      "blink_ms": 900
+    },
+    {
+      "type": "santa_hat",
+      "enabled": true,
+      "start": "2026-12-01",
+      "end": "2027-01-06"
+    }
+  ]
+}
